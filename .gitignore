@@ -1,0 +1,15 @@
+node_modules/
+**/target/
+**/dist/
+.runtime/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+video/*.mp4
+video/*.webm

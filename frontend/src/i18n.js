@@ -1,0 +1,2 @@
+import {createI18n} from 'vue-i18n';import en from './locales/en.json';import zh from './locales/zh-CN.json';export const i18n=createI18n({legacy:false,locale:localStorage.getItem('language')||'en',fallbackLocale:'en',messages:{en,'zh-CN':zh}});export const money=v=>new Intl.NumberFormat(i18n.global.locale.value,{style:'currency',currency:'CNY'}).format(v||0);
+export const dateOnly=v=>v?new Intl.DateTimeFormat(i18n.global.locale.value,{year:'numeric',month:'short',day:'numeric',timeZone:'Asia/Shanghai'}).format(new Date(v)):'';

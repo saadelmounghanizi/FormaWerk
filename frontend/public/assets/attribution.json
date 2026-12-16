@@ -1,0 +1,58 @@
+[
+  {
+    "code": "TABLE",
+    "source": "https://commons.wikimedia.org/wiki/File:Dining_table_brown.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vaibhavratnaparkhi&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vaibhavratnaparkhi (page does not exist)\">Vaibhavratnaparkhi</a>",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modification": "Cropped for display. Illustrative demo furniture photograph; not an exact commercial product."
+  },
+  {
+    "code": "CABINET",
+    "source": "https://commons.wikimedia.org/wiki/File:McIntosh_Teak_Sideboard_Circa_1960s-closed.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Tangerineduel\" title=\"User:Tangerineduel\">Tangerineduel</a>",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "modification": "Cropped for display. Illustrative demo furniture photograph; not an exact commercial product."
+  },
+  {
+    "code": "CHAIR",
+    "source": "https://commons.wikimedia.org/wiki/File:Hans_J_Wegner_Wishbone_Chair.jpg",
+    "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Hans_Wegner\" class=\"extiw\" title=\"w:en:Hans Wegner\"><span title=\"Danish furniture designer (1914–2007)\">Hans Wegner</span></a></bdi>",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "modification": "Cropped for display. Illustrative demo furniture photograph; not an exact commercial product."
+  },
+  {
+    "code": "DRESSER",
+    "source": "https://commons.wikimedia.org/wiki/File:Enfield_Shaker_Chest_of_Drawers.jpg",
+    "author": "Jim Gilmore, Enfield Shaker Museum",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modification": "Cropped for display. Illustrative demo furniture photograph; not an exact commercial product."
+  },
+  {
+    "code": "oak",
+    "source": "https://commons.wikimedia.org/wiki/File:Oak_Texture_-_5106733699_c1d5b0df29_b.jpg",
+    "author": "William Warby",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "modification": "Cropped for display. Illustrative demo furniture photograph; not an exact commercial product."
+  },
+  {
+    "code": "walnut",
+    "source": "https://commons.wikimedia.org/wiki/File:Texture_de_noyer.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cyril5555\" title=\"User:Cyril5555\">Cyril5555</a>",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "modification": "Cropped for display. Illustrative demo furniture photograph; not an exact commercial product."
+  },
+  {
+    "code": "linen",
+    "source": "https://commons.wikimedia.org/wiki/File:Linen,_Texture_(2242358989).jpg",
+    "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/10997674@N07\">Gordana Adamovic-Mladenovic</a> from Windsor, Canada",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "modification": "Cropped for display. Illustrative demo furniture photograph; not an exact commercial product."
+  }
+]
